@@ -7,10 +7,14 @@
 <div class="card">
     <img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
     <h2 class="card-name">{{ row[1] }}</h2>
-    <p class="card-about">{{ row[3][:100] }}...</p>
+
+<p class="card-about">{{ row[3][:80] }}</p>
     <p>📍 {{ row[5] }}</p>
     <p>🏆 Premierships: {{ row[7] }}</p>
     <p>📅 Founded: {{ row[6] }}</p>
+    <a href="{{ row[2] }}" target="_blank">
+    <button class="btn">View Team</button>
+</a>
 </div>
 
 {% endfor %}
