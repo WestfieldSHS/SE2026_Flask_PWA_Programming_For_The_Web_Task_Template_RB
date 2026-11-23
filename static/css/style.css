@@ -7,14 +7,131 @@
 }
 
 body {
-  background: #20e948;
-  font-family: "Nunito", sans-serif;
+  background: linear-gradient(180deg, #007239, #28692d);
+  font-family: "RL Font", monospace;
   font-size: 1rem;
 }
 
 main {
-  max-width: 900px;
+  max-width: 1400px;
   margin: auto;
-  padding: 0.5rem;
+  padding: 110px;
+}
+
+nav {
+  background: rgba(0, 0, 0, 0, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav img {
+  height: 100px;
+  margin-right: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  margin-right: 1rem;
+}
+
+nav ul li a { /*Home, Add me, About*/
+  text-decoration-line: none;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+nav ul li a:hover {
+  color: #14e6dd;
+}
+
+nav h1 { /* Heading*/
+  color: #ffffff;
+  font-size: 56px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 4rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  justify-items: center;
+  align-items: start;
+}
+
+.card {
+  border: 4px solid rgb(0, 255, 55);
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  flex-direction: column;
+  width: 350px;
+  height: 500px;
+  background: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+  border-radius: 10px;
+  margin: auto;
+  overflow: hidden;
+
+}
+
+.card-image {
+  max-width: 300px;
+  margin: 0 auto;
+  display: block;
+  height: 250px;
+  object-fit: contain;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.card-name {
+  color: #222;
+  font-weight: bold;
+  text-transform: capitalize;
   text-align: center;
+  font-size: 1.4rem;
+  margin-top: 0.5rem;
+}
+
+.card-about {
+  text-overflow: ellipsis;
+  width: 15rem;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  border: none;
+  background: #0a347a;
+  border-radius: 5px;
+  box-shadow: 1px 1px 2px rgba(21, 21, 21, 0.1);
+  cursor: pointer;
+  font-size: 1.25rem;
+  margin: 0 1rem;
+  padding: 0.25rem 2rem;
+  transition: all 0.25s ease-in-out;
+  background: hsl(0, 0%, 0%);
+  color: hsl(0, 0%, 97%);
+  margin-bottom: 1rem;
+}
+
+.btn:focus,
+.btn:hover {
+  box-shadow: 1px 1px 2px rgba(21, 21, 21, 0.2);
+  background: hsl(111, 21%, 86%);
+}
+
+.about-cards {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  text-align: justify;
+  text-justify: inter-word;
 }
