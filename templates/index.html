@@ -8,7 +8,9 @@
     <img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
     <h2 class="card-name">{{ row[1] }}</h2>
 
-<p class="card-about">{{ row[3][:80] }}</p>
+<p class="card-about">
+    {{ row[3][:5000] }}
+</p>
     <p>📍 {{ row[5] }}</p>
     <p>🏆 Premierships: {{ row[7] }}</p>
     <p>📅 Founded: {{ row[6] }}</p>
