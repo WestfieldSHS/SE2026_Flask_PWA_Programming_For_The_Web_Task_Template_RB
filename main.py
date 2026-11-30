@@ -15,7 +15,7 @@ def index():
     )
 
 
-@app.route('/add.html', methods=['GET', 'POST'])
+@app.route('/add.html', methods=['POST', 'GET'])
 def add():
 
     if request.method == 'POST':
@@ -38,12 +38,10 @@ def add():
                 already_exists=True
             )
 
-    return render_template('add.html')
+    else:
+
+        return render_template('add.html')
 
 
 if __name__ == '__main__':
-    app.run(
-        debug=True,
-        host='0.0.0.0',
-        port=5000
-    )
+    app.run(debug=True, host='0.0.0.0', port=5000)

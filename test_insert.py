@@ -9,7 +9,7 @@ except Exception as e:
 
 # Verify it worked
 import sqlite3
-con = sqlite3.connect("database/data_source.db")
+con = sqlite3.connect("data_source.db")
 cur = con.cursor()
 cur.execute("SELECT * FROM contact_list WHERE email = 'test@example.com'")
 result = cur.fetchone()
