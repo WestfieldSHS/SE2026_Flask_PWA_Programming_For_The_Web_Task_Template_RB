@@ -252,7 +252,7 @@ nav h1 { /* Heading*/
 /* Submit Button */
 .btn-submit {
   padding: 1rem 2rem;
-  background: var(--primary-color, #2196f3);
+  background: var(--primary-color, #13dceb);
   color: white;
   border: none;
   border-radius: 6px;
