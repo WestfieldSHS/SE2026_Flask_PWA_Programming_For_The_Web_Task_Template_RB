@@ -144,3 +144,16 @@ VALUES (
     '1935',
     '8'
 );
+
+INSERT INTO team(teamID, teamname, hyperlink, description, image, homecity, founded, premierships, state)
+VALUES (
+    '11'
+    'New Zealand Warriors',
+    'https://en.wikipedia.org/wiki/New_Zealand_Warriors',
+    'The New Zealand Warriors are a professional rugby league club based in Auckland, New Zealand that competes in the National Rugby League (NRL) premiership and is the League's only team from outside Australia. They were formed in 1995 as the Auckland Warriors, and are affectionately known as the Wahs. The Warriors are coached by Andrew Webster. Mitch Barnett and James Fisher Harris are the current co-captains.[3] The Warriors are based at Mount Smart Stadium in the Auckland suburb of Penrose.',
+    'static/images/team_logos/nzwarriors.png',
+    'Auckland, New Zealand',
+    '1995',
+    '0',
+    'NZ'
+

@@ -1,22 +1,28 @@
-{% extends "layout.html" %}{% block content %}
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="filter-buttons">
+    <a href="/" class="filter-btn">All Teams</a>
+    <a href="/?state=NSW" class="filter-btn">NSW</a>
+    <a href="/?state=VIC" class="filter-btn">VIC</a>
+    <a href="/?state=QLD" class="filter-btn">QLD</a>
+</div>
 
 <div class="container">
 {% for row in content %}
 
 <div class="card">
-    <img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
+<img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
     <h2 class="card-name">{{ row[1] }}</h2>
+    <p class="card-about">
+        {{ row[3][:500000] }}</p>
 
-<p class="card-about">
-    {{ row[3][:5000000] }}
-</p>
     <p>📍 {{ row[5] }}</p>
     <p>🏆 Premierships: {{ row[7] }}</p>
     <p>📅 Founded: {{ row[6] }}</p>
-    <p class="card-city">Homecity: {{ row [5] }}</p>
+
     <a href="{{ row[2] }}" target="_blank">
-    <button class="btn">View Team</button>
-</a>
+        <button class="btn">View Team</button></a>
 </div>
 
 {% endfor %}

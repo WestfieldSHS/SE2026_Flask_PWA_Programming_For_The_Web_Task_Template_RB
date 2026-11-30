@@ -5,14 +5,15 @@ import sqlite3
 app = Flask(__name__)
 
 
-@app.route('/index.html', methods=['GET'])
-@app.route('/', methods=['GET', 'POST'])
+@app.route("/index.html", methods=["GET"])
+@app.route("/", methods=["POST", "GET"])
 def index():
-    content = dbHandler.listTeams()
-    return render_template(
-        'index.html',
-        content=content
-    )
+    state = request.args.get('state')
+    if state:
+        data = dbHandler.listTeamBystate(state)
+    else:
+        data = dbHandler.listTeam()
+    return render_template("/index.html", content=data)
 
 
 @app.route('/add.html', methods=['POST', 'GET'])

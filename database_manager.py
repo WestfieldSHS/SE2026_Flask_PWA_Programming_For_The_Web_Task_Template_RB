@@ -1,6 +1,6 @@
 import sqlite3 as sql
 
-def listTeams():
+def listTeam():
   con = sql.connect("data_source.db")
   cur = con.cursor()
   data = cur.execute('SELECT * FROM team').fetchall()
@@ -31,5 +31,9 @@ def insertContact(email, name):
     con.close()
 
 
-
+def listTeamBystate(state):
+    with sql.connect("data_source.db") as con:
+        cur = con.cursor()
+        data = cur.execute("SELECT * FROM team WHERE state = ?", (state,)).fetchall()
+    return data
     
