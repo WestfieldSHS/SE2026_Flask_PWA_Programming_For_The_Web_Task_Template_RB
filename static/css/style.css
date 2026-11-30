@@ -113,6 +113,19 @@ nav h1 { /* Heading*/
   overflow: hidden;
 }
 
+.card-city {
+  text-overflow: ellipsis;
+  height: 200px;
+  width: 100%;
+  white-space: normal;
+  margin-bottom: 1rem;
+  text-overflow: ellipsis;
+  overflow-x: auto;
+  overflow: hidden;
+  font-style: italic;
+  text-align: center;
+}
+
 .card-hover {
   transform: translateY(-5px);
   transition: 0.3s ease;
