@@ -6,16 +6,19 @@
     <a href="/?state=NSW" class="filter-btn">NSW</a>
     <a href="/?state=VIC" class="filter-btn">VIC</a>
     <a href="/?state=QLD" class="filter-btn">QLD</a>
+    <a href="/?state=NZ" class="filter-btn">NZ</a>
 </div>
+
 
 <div class="container">
 {% for row in content %}
+
 
 <div class="card">
 <img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
     <h2 class="card-name">{{ row[1] }}</h2>
     <p class="card-about">
-        {{ row[3][:500000] }}</p>
+        {{ row[3][:1200] }}</p>
 
     <p>📍 {{ row[5] }}</p>
     <p>🏆 Premierships: {{ row[7] }}</p>
