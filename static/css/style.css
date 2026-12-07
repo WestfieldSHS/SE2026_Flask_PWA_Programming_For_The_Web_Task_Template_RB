@@ -391,3 +391,43 @@ nav h1 { /* Heading*/
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+@media (max-width: 768px) {
+
+    main {
+        padding: 20px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-image {
+        max-width: 200px;
+        height: auto;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav img {
+        height: 70px;
+        margin: 0 auto 10px auto;
+    }
+
+    nav h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

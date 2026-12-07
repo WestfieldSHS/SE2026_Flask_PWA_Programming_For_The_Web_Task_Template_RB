@@ -1,0 +1,45 @@
+{
+  "id": "/",
+  "name": "FootyPulse",
+  "short_name": "FootyPulse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#007239",
+  "theme_color": "#002E23",
+
+  "icons": [
+    {
+      "src": "icons/icon-128x128.png",
+      "type": "image/png",
+      "sizes": "128x128",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "icons/desktop_screenshot.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "label": "FootyPulse desktop view"
+    },
+    {
+      "src": "icons/mobile_screenshot.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "label": "FootyPulse mobile view"
+    }
+  ]
+}
