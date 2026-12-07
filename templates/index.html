@@ -1,33 +1,57 @@
+<!-- Copies the main header, navigation bar, and styling from layout.html -->
 {% extends "layout.html" %}
+<!-- Starts the main content for this page -->
 {% block content %}
 
+<!-- Creates a row of buttons so users can filter teams by state -->
 <div class="filter-buttons">
+    <!-- Link to show every NRL team -->
     <a href="/" class="filter-btn">All Teams</a>
+    <!-- Link to filter and show only New South Wales teams -->
     <a href="/?state=NSW" class="filter-btn">NSW</a>
+    <!-- Link to filter and show only Victoria teams -->
     <a href="/?state=VIC" class="filter-btn">VIC</a>
+    <!-- Link to filter and show only Queensland teams -->
     <a href="/?state=QLD" class="filter-btn">QLD</a>
+    <!-- Link to filter and show only New Zealand teams -->
     <a href="/?state=NZ" class="filter-btn">NZ</a>
+<!-- Ends the filter buttons row -->
 </div>
 
 
+<!-- Creates the grid layout that holds all the team cards -->
 <div class="container">
+<!-- Loops through each team row sent from the database -->
 {% for row in content %}
 
 
+<!-- Creates a single white card box for one team -->
 <div class="card">
+<!-- Shows the team's logo image (column 4) with the team name (column 1) as alt text -->
 <img class="card-image" src="{{ row[4] }}" alt="{{ row[1] }}">
+    <!-- Shows the team's name as a heading -->
     <h2 class="card-name">{{ row[1] }}</h2>
+    <!-- Shows the team's description (column 3), cut off at 1200 characters so it fits nicely -->
     <p class="card-about">
         {{ row[3][:1200] }}</p>
 
+    <!-- Shows the team's home city or location (column 5) -->
     <p>📍 {{ row[5] }}</p>
+    <!-- Shows how many premierships the team has won (column 7) -->
     <p>🏆 Premierships: {{ row[7] }}</p>
+    <!-- Shows the year the club was founded (column 6) -->
     <p>📅 Founded: {{ row[6] }}</p>
 
+    <!-- Link that opens the team's official website (column 2) in a new browser tab -->
     <a href="{{ row[2] }}" target="_blank">
+        <!-- Button inside the link that users click to read more -->
         <button class="btn">Read More</button></a>
+<!-- Ends the single team card -->
 </div>
 
+<!-- Ends the loop once a card has been made for every team -->
 {% endfor %}
+<!-- Ends the grid container -->
 </div>
+<!-- Ends the main content for this page -->
 {% endblock %}

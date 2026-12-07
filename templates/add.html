@@ -1,32 +1,48 @@
-{% extends 'layout.html' %} {% block title %}Subscribe to Newsletter{% endblock
-%} {% block content %}
+<!-- Copies the main header, navigation bar, and styling from layout.html -->
+{% extends 'layout.html' %}
+
+<!-- Sets the page title in the browser tab -->
+{% block title %}Subscribe to Newsletter{% endblock %}
+
+<!-- Starts the main content for this page -->
+{% block content %}
+<!-- Makes a centred box to hold the form -->
 <div class="form-container">
+  <!-- Main page heading -->
   <h1>🏉 Join FootyPulse</h1>
 
+  <!-- Short sentence explaining what the newsletter is for -->
   <p class="signup-text">
     Get NRL team updates, club news and season information.
-</p>
+  </p>
 
+  <!-- Checks if the user just finished signing up -->
   {% if is_done %}
-  <!-- Success message (shown after submission) -->
+  <!-- Shows a green thank-you box after signing up -->
   <div class="success-message">
     <h2>✅ Thank You for Subscribing!</h2>
     <p>We've received your subscription. You'll hear from us soon!</p>
+    <!-- Button link to go back to the home page -->
     <a href="/" class="btn-home">← Back to Home</a>
   </div>
 
+  <!-- Checks if the email is already saved in the database -->
   {% elif already_exists %}
-
-<div class="error-message">
+  <!-- Shows a warning box if the email was already used -->
+  <div class="error-message">
     <h2>⚠ Already Subscribed</h2>
     <p>This email address is already in our contact list.</p>
-</div>
+  </div>
 
+  <!-- Otherwise, shows the empty sign-up form -->
   {% else %}
-  <!-- Form (shown on initial visit) -->
+  <!-- Sends the user's info to Python when they click Subscribe -->
   <form method="POST" action="/add.html" class="contact-form">
+    <!-- Groups the name label, input box, and hint together -->
     <div class="form-group">
+      <!-- Label for the name box -->
       <label for="name">Your Name:</label>
+      <!-- Text box where the user types their name (must be 2–100 letters) -->
       <input
         type="text"
         id="name"
@@ -37,11 +53,15 @@
         placeholder="Enter your full name"
         autocomplete="name"
       />
+      <!-- Small helper text showing the name rules -->
       <span class="form-hint">Required • 2-100 characters</span>
     </div>
 
+    <!-- Groups the email label, input box, and hint together -->
     <div class="form-group">
+      <!-- Label for the email box -->
       <label for="email">Email Address:</label>
+      <!-- Email box that checks for a real email address with an @ symbol -->
       <input
         type="email"
         id="email"
@@ -51,11 +71,15 @@
         placeholder="your.email@example.com"
         autocomplete="email"
       />
+      <!-- Small helper text showing the email rules -->
       <span class="form-hint">Required • Must be a valid email</span>
     </div>
 
+    <!-- Button that submits the form -->
     <button type="submit" class="btn-submit">Subscribe</button>
   </form>
+  <!-- Ends the if/elif/else check -->
   {% endif %}
 </div>
+<!-- Ends the main content for this page -->
 {% endblock %}

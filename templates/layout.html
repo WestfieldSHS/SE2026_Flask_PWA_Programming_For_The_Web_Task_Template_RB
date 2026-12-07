@@ -1,20 +1,39 @@
+<!-- Tells the browser this is a modern HTML5 webpage -->
 <!DOCTYPE html>
+<!-- Starts the webpage and sets the language to English -->
 <html lang="en">
+  <!-- Holds hidden page settings, links, and the browser tab title -->
   <head>
+    <!-- Makes sure text, symbols, and emojis display properly -->
     <meta charset="UTF-8" />
+    <!-- Adjusts the page size so it looks good on phones and tablets -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Helps older Microsoft browsers display the page properly -->
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <!-- Security rule that only allows JavaScript files from your own website to run -->
     <meta http-equiv="Content-Security-Policy" content="script-src 'self';" />
+    <!-- Connects your CSS stylesheet to make the website look good -->
     <link rel="stylesheet" href="static/css/style.css" />
+    <!-- Sets the title shown on the browser tab -->
     <title>FootyPulse | NRL Teams</title>
+    <!-- Links the manifest file so users can install the website as an app (PWA) -->
     <link rel="manifest" href="static/manifest.json" />
+    <!-- Sets the tiny icon shown next to the title in the browser tab -->
     <link rel="icon" type="image/x-icon" href="static/images/favicon.png" />
+  <!-- Closes the head section -->
   </head>
 
+  <!-- Holds everything the user actually sees on the screen -->
   <body>
+    <!-- Wraps the main content of the page -->
     <main>
+      <!-- Loads the navigation menu bar at the top and leaves a space for each page's unique content -->
       {% include "partials/menu.html" %} {% block content %}{% endblock %}
+    <!-- Closes the main content wrapper -->
     </main>
+    <!-- Connects your JavaScript file (which loads the offline service worker) -->
     <script src="static/js/app.js"></script>
+  <!-- Closes the visible body section -->
   </body>
+<!-- Ends the HTML webpage -->
 </html>
